@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="840" height="701" viewBox="0 0 840 701" role="img" aria-labelledby="title">
-<title id="title">15,427 GitHub contributions in the last 12 months</title>
+<title id="title">15,299 GitHub contributions in the last 12 months</title>
 <style>
   text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif; fill: #f0f6fc; font-variant-numeric: tabular-nums; }
   .big { font-size: 40px; font-weight: 600; letter-spacing: -0.5px; }
@@ -13,7 +13,7 @@
   .rule { stroke: #3d444d; stroke-width: 1; }
 </style>
 <rect x="0.5" y="0.5" width="839" height="700" rx="6" fill="#0d1117" stroke="#3d444d"/>
-<text x="28" y="66" class="big">15,427</text>
+<text x="28" y="66" class="big">15,299</text>
 <text x="28" y="92" class="label">contributions in the last 12 months  ·  on GitHub since 2015</text>
 <rect x="443" y="89.0" width="5" height="3.0" rx="1" fill="#3fb950" fill-opacity="0.37"/>
 <rect x="450" y="88.5" width="5" height="3.5" rx="1" fill="#3fb950" fill-opacity="0.40"/>
@@ -70,27 +70,27 @@
 <rect x="807" y="89.0" width="5" height="3.0" rx="1" fill="#3fb950" fill-opacity="0.36"/>
 <line x1="28" x2="812" y1="120" y2="120" class="rule"/>
 <text x="28" y="158" class="section">Last 12 months</text>
-<text x="178" y="158" class="stat">10,353</text>
+<text x="178" y="158" class="stat">10,314</text>
 <text x="178" y="176" class="label">Commits</text>
-<text x="336.5" y="158" class="stat">2,943</text>
+<text x="336.5" y="158" class="stat">2,953</text>
 <text x="336.5" y="176" class="label">Pull requests</text>
 <text x="495" y="158" class="stat">9</text>
 <text x="495" y="176" class="label">Code reviews</text>
-<text x="653.5" y="158" class="stat">1,859</text>
+<text x="653.5" y="158" class="stat">1,867</text>
 <text x="653.5" y="176" class="label">Issues opened</text>
-<text x="178" y="212" class="stat">81</text>
+<text x="178" y="212" class="stat">80</text>
 <text x="178" y="230" class="label">Repos contributed to</text>
-<text x="336.5" y="212" class="stat">11<tspan class="unit"> days</tspan></text>
+<text x="336.5" y="212" class="stat">12<tspan class="unit"> days</tspan></text>
 <text x="336.5" y="230" class="label">Current streak</text>
-<text x="495" y="212" class="stat">69<tspan class="unit"> days</tspan></text>
+<text x="495" y="212" class="stat">68<tspan class="unit"> days</tspan></text>
 <text x="495" y="230" class="label">Longest streak</text>
 <text x="653.5" y="212" class="stat">1,351</text>
 <text x="653.5" y="230" class="label">Best day</text>
 <line x1="28" x2="812" y1="254" y2="254" class="rule"/>
 <text x="28" y="292" class="section">All time</text>
-<text x="178" y="292" class="stat">2,900</text>
+<text x="178" y="292" class="stat">2,911</text>
 <text x="178" y="310" class="label">Merged PRs</text>
-<text x="336.5" y="292" class="stat">2,046</text>
+<text x="336.5" y="292" class="stat">2,054</text>
 <text x="336.5" y="310" class="label">Issues opened</text>
 <text x="495" y="292" class="stat">4</text>
 <text x="495" y="310" class="label">Stars earned</text>
@@ -100,26 +100,26 @@
 <text x="28" y="368" class="section">Languages</text>
 <clipPath id="langs"><rect x="178" y="360" width="634" height="8" rx="4"/></clipPath>
 <g clip-path="url(#langs)"><rect x="178" y="360" width="634" height="8" fill="#151b23"/>
-<rect x="178.0" y="360" width="317.1" height="8" fill="#3178c6"/>
-<rect x="495.1" y="360" width="139.9" height="8" fill="#3572A5"/>
-<rect x="635.0" y="360" width="43.8" height="8" fill="#f1e05a"/>
-<rect x="678.7" y="360" width="32.9" height="8" fill="#e34c26"/>
-<rect x="711.6" y="360" width="26.5" height="8" fill="#4F5D95"/>
-<rect x="738.0" y="360" width="22.3" height="8" fill="#ff5a03"/>
-<rect x="760.4" y="360" width="18.7" height="8" fill="#dea584"/>
+<rect x="178.0" y="360" width="313.0" height="8" fill="#3178c6"/>
+<rect x="491.0" y="360" width="141.9" height="8" fill="#3572A5"/>
+<rect x="632.9" y="360" width="44.4" height="8" fill="#f1e05a"/>
+<rect x="677.2" y="360" width="33.3" height="8" fill="#e34c26"/>
+<rect x="710.5" y="360" width="26.8" height="8" fill="#4F5D95"/>
+<rect x="737.4" y="360" width="22.6" height="8" fill="#ff5a03"/>
+<rect x="760.0" y="360" width="19.0" height="8" fill="#dea584"/>
 </g>
 <circle cx="182" cy="390" r="4" fill="#3178c6"/>
-<text x="192" y="394" class="lang">TypeScript<tspan dx="6" class="unit">50.0%</tspan></text>
+<text x="192" y="394" class="lang">TypeScript<tspan dx="6" class="unit">49.4%</tspan></text>
 <circle cx="340.5" cy="390" r="4" fill="#3572A5"/>
-<text x="350.5" y="394" class="lang">Python<tspan dx="6" class="unit">22.1%</tspan></text>
+<text x="350.5" y="394" class="lang">Python<tspan dx="6" class="unit">22.4%</tspan></text>
 <circle cx="499" cy="390" r="4" fill="#f1e05a"/>
-<text x="509" y="394" class="lang">JavaScript<tspan dx="6" class="unit">6.9%</tspan></text>
+<text x="509" y="394" class="lang">JavaScript<tspan dx="6" class="unit">7.0%</tspan></text>
 <circle cx="657.5" cy="390" r="4" fill="#e34c26"/>
-<text x="667.5" y="394" class="lang">HTML<tspan dx="6" class="unit">5.2%</tspan></text>
+<text x="667.5" y="394" class="lang">HTML<tspan dx="6" class="unit">5.3%</tspan></text>
 <circle cx="182" cy="412" r="4" fill="#4F5D95"/>
 <text x="192" y="416" class="lang">PHP<tspan dx="6" class="unit">4.2%</tspan></text>
 <circle cx="340.5" cy="412" r="4" fill="#ff5a03"/>
-<text x="350.5" y="416" class="lang">Astro<tspan dx="6" class="unit">3.5%</tspan></text>
+<text x="350.5" y="416" class="lang">Astro<tspan dx="6" class="unit">3.6%</tspan></text>
 <circle cx="499" cy="412" r="4" fill="#dea584"/>
 <text x="509" y="416" class="lang">Rust<tspan dx="6" class="unit">3.0%</tspan></text>
 <line x1="28" x2="812" y1="438" y2="438" class="rule"/>
