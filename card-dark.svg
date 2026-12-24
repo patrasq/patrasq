@@ -70,7 +70,7 @@
 <rect x="807" y="78.3" width="5" height="13.7" rx="1" fill="#3fb950" fill-opacity="0.53"/>
 <line x1="28" x2="812" y1="120" y2="120" class="rule"/>
 <text x="28" y="158" class="section">Last 12 months</text>
-<text x="178" y="158" class="stat">10,507</text>
+<text x="178" y="158" class="stat">10,495</text>
 <text x="178" y="176" class="label">Commits</text>
 <text x="336.5" y="158" class="stat">3,943</text>
 <text x="336.5" y="176" class="label">Pull requests</text>
@@ -100,9 +100,9 @@
 <text x="28" y="368" class="section">Languages</text>
 <clipPath id="langs"><rect x="178" y="360" width="634" height="8" rx="4"/></clipPath>
 <g clip-path="url(#langs)"><rect x="178" y="360" width="634" height="8" fill="#151b23"/>
-<rect x="178.0" y="360" width="311.5" height="8" fill="#3178c6"/>
-<rect x="489.5" y="360" width="137.7" height="8" fill="#3572A5"/>
-<rect x="627.2" y="360" width="51.7" height="8" fill="#f1e05a"/>
+<rect x="178.0" y="360" width="311.6" height="8" fill="#3178c6"/>
+<rect x="489.6" y="360" width="137.7" height="8" fill="#3572A5"/>
+<rect x="627.3" y="360" width="51.7" height="8" fill="#f1e05a"/>
 <rect x="679.0" y="360" width="32.0" height="8" fill="#e34c26"/>
 <rect x="710.9" y="360" width="26.1" height="8" fill="#4F5D95"/>
 <rect x="737.0" y="360" width="21.8" height="8" fill="#ff5a03"/>
